@@ -28,6 +28,10 @@
 /docs/redesign-activities.md
 /scripts/build_intro_presenter.py
 /scripts/build_introduction.mjs
+# Regenerable raw downloads / fetch caches for the TfL step-free access project --
+# scripts/01-10 recreate these from public APIs; see tfl-step-free-access/data/SOURCES.md
+/tfl-step-free-access/data/raw/
+/tfl-step-free-access/cache/
 /scripts/build_introduction_pdf.py
 /scripts/check_intro_sync.py
 /scripts/build_notebooks.py

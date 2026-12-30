@@ -21,6 +21,11 @@ dependencies = [
     "nbformat>=5.10",
     "nbconvert>=7.16",
     "statsmodels>=0.14.5",
+    "openpyxl>=3.1.5",
+    "osmnx>=2.2.0",
+    "requests>=2.31",
+    "scikit-learn>=1.10.0",
+    "truststore>=0.10.5",
 ]
 
 [dependency-groups]
