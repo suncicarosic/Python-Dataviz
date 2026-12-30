@@ -1,0 +1,501 @@
+naptan_id,name,lsoa_code,population_2021,already_covered
+940GZZLUASL,Arsenal Underground Station,E01001718,1740,False
+940GZZLUASL,Arsenal Underground Station,E01002730,1753,False
+940GZZLUASL,Arsenal Underground Station,E01002732,1807,False
+940GZZLUASL,Arsenal Underground Station,E01002734,2366,False
+940GZZLUASL,Arsenal Underground Station,E01002736,1477,False
+940GZZLUASL,Arsenal Underground Station,E01002745,1412,False
+940GZZLUASL,Arsenal Underground Station,E01002747,1556,False
+940GZZLUASL,Arsenal Underground Station,E01002748,1654,False
+940GZZLUASL,Arsenal Underground Station,E01002749,1524,False
+940GZZLUASL,Arsenal Underground Station,E01002751,1837,False
+940GZZLUASL,Arsenal Underground Station,E01002752,1621,False
+940GZZLUASL,Arsenal Underground Station,E01033491,1932,False
+940GZZLUASL,Arsenal Underground Station,E01033493,1313,False
+940GZZLUASL,Arsenal Underground Station,E01033494,1534,False
+940GZZLUASL,Arsenal Underground Station,E01035651,1574,False
+940GZZLUASL,Arsenal Underground Station,E01035653,1422,False
+940GZZLUASL,Arsenal Underground Station,E01035654,1163,False
+940GZZLUBKE,Barkingside Underground Station,E01003638,1907,False
+940GZZLUBKE,Barkingside Underground Station,E01003639,2256,False
+940GZZLUBKE,Barkingside Underground Station,E01003701,2053,False
+940GZZLUBSC,Barons Court Underground Station,E01001866,1505,False
+940GZZLUBSC,Barons Court Underground Station,E01001867,1136,True
+940GZZLUBSC,Barons Court Underground Station,E01001868,1261,False
+940GZZLUBSC,Barons Court Underground Station,E01001870,1687,True
+940GZZLUBSC,Barons Court Underground Station,E01001871,1515,True
+940GZZLUBSC,Barons Court Underground Station,E01001872,1361,False
+940GZZLUBSC,Barons Court Underground Station,E01001886,1523,False
+940GZZLUBSC,Barons Court Underground Station,E01001889,1389,True
+940GZZLUBSC,Barons Court Underground Station,E01001890,1714,True
+940GZZLUBSC,Barons Court Underground Station,E01001891,2544,True
+940GZZLUBSC,Barons Court Underground Station,E01001892,1330,False
+940GZZLUBSC,Barons Court Underground Station,E01001900,1713,True
+940GZZLUBSC,Barons Court Underground Station,E01001908,1379,False
+940GZZLUBSC,Barons Court Underground Station,E01001909,1763,False
+940GZZLUBSC,Barons Court Underground Station,E01001910,1335,False
+940GZZLUBSC,Barons Court Underground Station,E01001911,1710,True
+940GZZLUBSC,Barons Court Underground Station,E01001913,1386,False
+940GZZLUBSC,Barons Court Underground Station,E01001914,1504,False
+940GZZLUBOS,Boston Manor Underground Station,E01001299,1755,False
+940GZZLUBOS,Boston Manor Underground Station,E01001302,1602,False
+940GZZLUBOS,Boston Manor Underground Station,E01001306,1637,False
+940GZZLUBOS,Boston Manor Underground Station,E01002563,1910,False
+940GZZLUBDS,Bounds Green Underground Station,E01001390,1817,False
+940GZZLUBDS,Bounds Green Underground Station,E01001392,1866,True
+940GZZLUBDS,Bounds Green Underground Station,E01001393,1970,False
+940GZZLUBDS,Bounds Green Underground Station,E01001965,1636,False
+940GZZLUBDS,Bounds Green Underground Station,E01001969,1966,False
+940GZZLUBDS,Bounds Green Underground Station,E01001970,1904,False
+940GZZLUBDS,Bounds Green Underground Station,E01001971,1906,True
+940GZZLUBDS,Bounds Green Underground Station,E01001973,2548,False
+940GZZLUBDS,Bounds Green Underground Station,E01001974,2213,False
+940GZZLUBDS,Bounds Green Underground Station,E01001975,1822,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002698,2040,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002708,2115,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002712,1378,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002713,2812,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002762,1872,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002763,1302,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002764,1816,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002765,2857,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002766,2180,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002767,2151,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002783,1701,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002787,1472,False
+940GZZLUCAR,Caledonian Road Underground Station,E01002796,1109,False
+940GZZLUCAR,Caledonian Road Underground Station,E01033486,1034,False
+940GZZLUCAR,Caledonian Road Underground Station,E01033487,1199,False
+940GZZLUCAR,Caledonian Road Underground Station,E01033488,1644,False
+940GZZLUCHL,Chancery Lane Underground Station,E01000914,1419,False
+940GZZLUCHL,Chancery Lane Underground Station,E01000915,1530,False
+940GZZLUCHL,Chancery Lane Underground Station,E01000916,1853,False
+940GZZLUCHL,Chancery Lane Underground Station,E01000917,1653,False
+940GZZLUCHL,Chancery Lane Underground Station,E01000918,1792,True
+940GZZLUCHL,Chancery Lane Underground Station,E01000920,1623,False
+940GZZLUCHL,Chancery Lane Underground Station,E01002724,1923,False
+940GZZLUCHL,Chancery Lane Underground Station,E01004735,2027,False
+940GZZLUCHL,Chancery Lane Underground Station,E01032740,1392,False
+940GZZLUCWL,Chigwell Underground Station,E01021751,1411,False
+940GZZLUCWL,Chigwell Underground Station,E01021767,1978,False
+940GZZLUCGN,Covent Garden Underground Station,E01000855,1310,True
+940GZZLUCGN,Covent Garden Underground Station,E01000918,1792,True
+940GZZLUCGN,Covent Garden Underground Station,E01000919,1440,True
+940GZZLUCGN,Covent Garden Underground Station,E01004734,1691,True
+940GZZLUCGN,Covent Garden Underground Station,E01004735,2027,False
+940GZZLUCGN,Covent Garden Underground Station,E01004763,2016,True
+940GZZLUDBN,Debden Underground Station,E01021771,1745,False
+940GZZLUDBN,Debden Underground Station,E01021773,1558,False
+940GZZLUDBN,Debden Underground Station,E01021776,1758,False
+940GZZLUECM,Ealing Common Underground Station,E01001231,2045,True
+940GZZLUECM,Ealing Common Underground Station,E01001232,1558,False
+940GZZLUECM,Ealing Common Underground Station,E01001234,1370,False
+940GZZLUECM,Ealing Common Underground Station,E01001235,1775,True
+940GZZLUECM,Ealing Common Underground Station,E01001237,1563,False
+940GZZLUECM,Ealing Common Underground Station,E01001350,1439,False
+940GZZLUECM,Ealing Common Underground Station,E01001352,1584,True
+940GZZLUECM,Ealing Common Underground Station,E01001354,2056,True
+940GZZLUEAN,East Acton Underground Station,E01001240,1825,True
+940GZZLUEAN,East Acton Underground Station,E01001243,2388,False
+940GZZLUEAN,East Acton Underground Station,E01001875,1835,False
+940GZZLUEAN,East Acton Underground Station,E01001876,2372,False
+940GZZLUEAN,East Acton Underground Station,E01001878,1618,False
+940GZZLUEAN,East Acton Underground Station,E01001959,2019,False
+940GZZLUEAE,Eastcote Underground Station,E01002417,1780,False
+940GZZLUEAE,Eastcote Underground Station,E01002418,1777,False
+940GZZLUEAE,Eastcote Underground Station,E01002419,1690,False
+940GZZLUEAE,Eastcote Underground Station,E01002420,1616,False
+940GZZLUEAE,Eastcote Underground Station,E01002431,1339,False
+940GZZLUEAE,Eastcote Underground Station,E01002432,1503,False
+940GZZLUEPG,Epping Underground Station,E01021757,1715,False
+940GZZLUEPG,Epping Underground Station,E01021758,1529,False
+940GZZLUFLP,Fairlop Underground Station,E01003700,2525,False
+940GZZLUFLP,Fairlop Underground Station,E01003701,2053,False
+940GZZLUFLP,Fairlop Underground Station,E01003704,2032,True
+940GZZLUFLP,Fairlop Underground Station,E01003705,2420,False
+940GZZLUFPK,Finsbury Park,E01001715,1286,False
+940GZZLUFPK,Finsbury Park,E01001716,1788,False
+940GZZLUFPK,Finsbury Park,E01001717,1126,False
+940GZZLUFPK,Finsbury Park,E01001718,1740,False
+940GZZLUFPK,Finsbury Park,E01001720,1707,False
+940GZZLUFPK,Finsbury Park,E01002064,1478,False
+940GZZLUFPK,Finsbury Park,E01002065,1596,False
+940GZZLUFPK,Finsbury Park,E01002732,1807,False
+940GZZLUFPK,Finsbury Park,E01002734,2366,False
+940GZZLUFPK,Finsbury Park,E01002735,2958,False
+940GZZLUFPK,Finsbury Park,E01002736,1477,False
+940GZZLUFPK,Finsbury Park,E01002737,1947,False
+940GZZLUFPK,Finsbury Park,E01002747,1556,False
+940GZZLUFPK,Finsbury Park,E01002748,1654,False
+940GZZLUFPK,Finsbury Park,E01002749,1524,False
+940GZZLUFPK,Finsbury Park,E01002805,1433,False
+940GZZLUGTR,Gloucester Road Underground Station,E01002812,1500,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002821,1080,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002834,1243,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002835,1411,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002836,1310,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002837,1045,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002839,1537,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002850,1405,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002887,1044,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002888,1562,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002890,1398,False
+940GZZLUGTR,Gloucester Road Underground Station,E01002891,1183,False
+940GZZLUGTR,Gloucester Road Underground Station,E01002892,1290,True
+940GZZLUGTR,Gloucester Road Underground Station,E01002898,1667,True
+940GZZLUGTR,Gloucester Road Underground Station,E01035713,1999,True
+940GZZLUGTR,Gloucester Road Underground Station,E01035714,2059,False
+940GZZLUGGH,Grange Hill Underground Station,E01003724,1483,False
+940GZZLUGGH,Grange Hill Underground Station,E01003725,1760,True
+940GZZLUGGH,Grange Hill Underground Station,E01021764,1893,True
+940GZZLUGGH,Grange Hill Underground Station,E01021765,2043,False
+940GZZLUGGH,Grange Hill Underground Station,E01021767,1978,False
+940GZZLUGFD,Greenford,E01001266,1833,False
+940GZZLUGFD,Greenford,E01001271,1920,False
+940GZZLUGFD,Greenford,E01001272,1720,False
+940GZZLUHGR,Hanger Lane Underground Station,E01000471,1721,True
+940GZZLUHGR,Hanger Lane Underground Station,E01001277,2041,False
+940GZZLUHGR,Hanger Lane Underground Station,E01001278,2081,False
+940GZZLUHGR,Hanger Lane Underground Station,E01001279,1492,False
+940GZZLUHGR,Hanger Lane Underground Station,E01001280,1816,False
+940GZZLUHGR,Hanger Lane Underground Station,E01033939,1931,False
+940GZZLUHNX,Hatton Cross Underground Station,E01002555,2068,False
+940GZZLUHBN,Holborn Underground Station,E01000850,1424,True
+940GZZLUHBN,Holborn Underground Station,E01000855,1310,True
+940GZZLUHBN,Holborn Underground Station,E01000914,1419,False
+940GZZLUHBN,Holborn Underground Station,E01000915,1530,False
+940GZZLUHBN,Holborn Underground Station,E01000917,1653,False
+940GZZLUHBN,Holborn Underground Station,E01000918,1792,True
+940GZZLUHBN,Holborn Underground Station,E01000919,1440,True
+940GZZLUHBN,Holborn Underground Station,E01000920,1623,False
+940GZZLUHBN,Holborn Underground Station,E01004735,2027,False
+940GZZLUHPK,Holland Park Underground Station,E01002825,1785,True
+940GZZLUHPK,Holland Park Underground Station,E01002828,1189,True
+940GZZLUHPK,Holland Park Underground Station,E01002864,1480,False
+940GZZLUHPK,Holland Park Underground Station,E01002866,1833,False
+940GZZLUHPK,Holland Park Underground Station,E01002868,1355,False
+940GZZLUHPK,Holland Park Underground Station,E01002869,1740,False
+940GZZLUHPK,Holland Park Underground Station,E01002871,1463,False
+940GZZLUHPK,Holland Park Underground Station,E01002872,1349,False
+940GZZLUHPK,Holland Park Underground Station,E01002873,1361,False
+940GZZLUHPK,Holland Park Underground Station,E01002875,1260,False
+940GZZLUHPK,Holland Park Underground Station,E01002882,1046,True
+940GZZLUHPK,Holland Park Underground Station,E01002883,1479,True
+940GZZLUHPK,Holland Park Underground Station,E01002884,1384,True
+940GZZLUHWY,Holloway Road Underground Station,E01002713,2812,False
+940GZZLUHWY,Holloway Road Underground Station,E01002730,1753,False
+940GZZLUHWY,Holloway Road Underground Station,E01002732,1807,False
+940GZZLUHWY,Holloway Road Underground Station,E01002739,1839,False
+940GZZLUHWY,Holloway Road Underground Station,E01002751,1837,False
+940GZZLUHWY,Holloway Road Underground Station,E01002762,1872,False
+940GZZLUHWY,Holloway Road Underground Station,E01002763,1302,False
+940GZZLUHWY,Holloway Road Underground Station,E01002765,2857,False
+940GZZLUHWY,Holloway Road Underground Station,E01002767,2151,False
+940GZZLUHWY,Holloway Road Underground Station,E01002795,1935,False
+940GZZLUHWY,Holloway Road Underground Station,E01002796,1109,False
+940GZZLUHWY,Holloway Road Underground Station,E01033486,1034,False
+940GZZLUHWY,Holloway Road Underground Station,E01033487,1199,False
+940GZZLUHWY,Holloway Road Underground Station,E01033488,1644,False
+940GZZLUHWY,Holloway Road Underground Station,E01033491,1932,False
+940GZZLUHWY,Holloway Road Underground Station,E01033494,1534,False
+940GZZLUHWY,Holloway Road Underground Station,E01035652,1282,False
+940GZZLUHWY,Holloway Road Underground Station,E01035653,1422,False
+940GZZLUHWY,Holloway Road Underground Station,E01035654,1163,False
+940GZZLUHWC,Hounslow Central Underground Station,E01002629,2680,False
+940GZZLUHWC,Hounslow Central Underground Station,E01002640,2255,True
+940GZZLUHWC,Hounslow Central Underground Station,E01002641,2691,True
+940GZZLUHWC,Hounslow Central Underground Station,E01002662,2508,False
+940GZZLUHWC,Hounslow Central Underground Station,E01033083,2217,True
+940GZZLUHWC,Hounslow Central Underground Station,E01033084,1976,False
+940GZZLUHWC,Hounslow Central Underground Station,E01034036,1854,True
+940GZZLUHWC,Hounslow Central Underground Station,E01034038,1800,False
+940GZZLUHWC,Hounslow Central Underground Station,E01034040,1657,False
+940GZZLUHPC,Hyde Park Corner Underground Station,E01002818,1385,True
+940GZZLUHPC,Hyde Park Corner Underground Station,E01004690,1065,True
+940GZZLUHPC,Hyde Park Corner Underground Station,E01004691,1151,True
+940GZZLUHPC,Hyde Park Corner Underground Station,E01004731,2002,False
+940GZZLUHPC,Hyde Park Corner Underground Station,E01004761,1205,True
+940GZZLUHPC,Hyde Park Corner Underground Station,E01004762,1549,True
+940GZZLUICK,Ickenham Underground Station,E01002460,1422,False
+940GZZLUICK,Ickenham Underground Station,E01002463,1489,True
+940GZZLUICK,Ickenham Underground Station,E01002464,1617,True
+940GZZLUICK,Ickenham Underground Station,E01002537,2483,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004682,1278,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004683,1491,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004684,1341,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004686,1399,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004694,1473,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004696,1445,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004697,1343,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004698,1336,False
+940GZZLULGT,Lancaster Gate Underground Station,E01004700,1485,False
+940GZZLULGT,Lancaster Gate Underground Station,E01033594,1500,False
+940GZZLULSQ,Leicester Square Underground Station,E01000855,1310,True
+940GZZLULSQ,Leicester Square Underground Station,E01000918,1792,True
+940GZZLULSQ,Leicester Square Underground Station,E01000919,1440,True
+940GZZLULSQ,Leicester Square Underground Station,E01004734,1691,True
+940GZZLULSQ,Leicester Square Underground Station,E01004735,2027,False
+940GZZLULSQ,Leicester Square Underground Station,E01004763,2016,True
+940GZZLULYN,Leyton Underground Station,E01004335,1740,False
+940GZZLULYN,Leyton Underground Station,E01004336,1555,False
+940GZZLULYN,Leyton Underground Station,E01004337,1742,False
+940GZZLULYN,Leyton Underground Station,E01004338,2020,False
+940GZZLULYN,Leyton Underground Station,E01004340,1880,False
+940GZZLULYN,Leyton Underground Station,E01004341,1935,False
+940GZZLULYN,Leyton Underground Station,E01004373,1798,False
+940GZZLULYN,Leyton Underground Station,E01004374,1967,False
+940GZZLULYN,Leyton Underground Station,E01004375,1933,False
+940GZZLULYN,Leyton Underground Station,E01004376,1891,False
+940GZZLULYN,Leyton Underground Station,E01004430,2677,False
+940GZZLULYN,Leyton Underground Station,E01034218,1821,False
+940GZZLULVT,Liverpool Street,E01000002,1384,True
+940GZZLULVT,Liverpool Street,E01000005,1100,False
+940GZZLULVT,Liverpool Street,E01002704,2356,False
+940GZZLULVT,Liverpool Street,E01004307,2336,False
+940GZZLULVT,Liverpool Street,E01004310,2021,False
+940GZZLULVT,Liverpool Street,E01032739,1619,True
+940GZZLULVT,Liverpool Street,E01033708,1869,False
+940GZZLULGN,Loughton Underground Station,E01021782,1410,False
+940GZZLULGN,Loughton Underground Station,E01021783,1581,False
+940GZZLUMRH,Manor House Underground Station,E01001714,2051,False
+940GZZLUMRH,Manor House Underground Station,E01001715,1286,False
+940GZZLUMRH,Manor House Underground Station,E01001716,1788,False
+940GZZLUMRH,Manor House Underground Station,E01001717,1126,False
+940GZZLUMRH,Manor House Underground Station,E01001804,1671,False
+940GZZLUMRH,Manor House Underground Station,E01001813,1955,False
+940GZZLUMRH,Manor House Underground Station,E01002002,1691,False
+940GZZLUMRH,Manor House Underground Station,E01002057,1794,False
+940GZZLUMRH,Manor House Underground Station,E01002058,1574,False
+940GZZLUMRH,Manor House Underground Station,E01035638,1891,False
+940GZZLUMRH,Manor House Underground Station,E01035639,1710,False
+940GZZLUMBA,Marble Arch Underground Station,E01004657,1214,True
+940GZZLUMBA,Marble Arch Underground Station,E01004658,1523,False
+940GZZLUMBA,Marble Arch Underground Station,E01004663,1418,False
+940GZZLUMBA,Marble Arch Underground Station,E01004680,1242,False
+940GZZLUMBA,Marble Arch Underground Station,E01004684,1341,False
+940GZZLUMBA,Marble Arch Underground Station,E01004686,1399,False
+940GZZLUMBA,Marble Arch Underground Station,E01004714,1668,True
+940GZZLUMBA,Marble Arch Underground Station,E01004762,1549,True
+940GZZLUMED,Mile End Underground Station,E01004228,1947,False
+940GZZLUMED,Mile End Underground Station,E01004229,1419,False
+940GZZLUMED,Mile End Underground Station,E01004230,2146,False
+940GZZLUMED,Mile End Underground Station,E01004231,1646,False
+940GZZLUMED,Mile End Underground Station,E01004232,1791,False
+940GZZLUMED,Mile End Underground Station,E01004264,1441,False
+940GZZLUMED,Mile End Underground Station,E01004267,2200,False
+940GZZLUMED,Mile End Underground Station,E01004268,1769,False
+940GZZLUMED,Mile End Underground Station,E01004270,2420,False
+940GZZLUMED,Mile End Underground Station,E01004271,2463,False
+940GZZLUMED,Mile End Underground Station,E01032785,2516,False
+940GZZLUMED,Mile End Underground Station,E01035670,4279,False
+940GZZLUMED,Mile End Underground Station,E01035674,1391,False
+940GZZLUMED,Mile End Underground Station,E01035675,1782,False
+940GZZLUMED,Mile End Underground Station,E01035680,1852,False
+940GZZLUNBP,Newbury Park Underground Station,E01003641,2035,False
+940GZZLUNBP,Newbury Park Underground Station,E01003642,1766,False
+940GZZLUNBP,Newbury Park Underground Station,E01003643,2275,False
+940GZZLUNBP,Newbury Park Underground Station,E01003645,2787,False
+940GZZLUNBP,Newbury Park Underground Station,E01003751,2274,False
+940GZZLUNBP,Newbury Park Underground Station,E01003753,1987,False
+940GZZLUNBP,Newbury Park Underground Station,E01003754,1721,False
+940GZZLUNBP,Newbury Park Underground Station,E01003755,2413,False
+940GZZLUNEN,North Ealing Underground Station,E01001235,1775,True
+940GZZLUNEN,North Ealing Underground Station,E01001273,1675,False
+940GZZLUNEN,North Ealing Underground Station,E01001274,1611,False
+940GZZLUNEN,North Ealing Underground Station,E01001275,1800,True
+940GZZLUNEN,North Ealing Underground Station,E01001350,1439,False
+940GZZLUNFD,Northfields Underground Station,E01001233,1444,False
+940GZZLUNFD,Northfields Underground Station,E01001299,1755,False
+940GZZLUNFD,Northfields Underground Station,E01001300,1615,False
+940GZZLUNFD,Northfields Underground Station,E01001302,1602,False
+940GZZLUNFD,Northfields Underground Station,E01001303,1725,False
+940GZZLUNFD,Northfields Underground Station,E01001304,1658,False
+940GZZLUNFD,Northfields Underground Station,E01001306,1637,False
+940GZZLUNFD,Northfields Underground Station,E01001382,1481,False
+940GZZLUNFD,Northfields Underground Station,E01001384,1748,False
+940GZZLUNFD,Northfields Underground Station,E01001385,1678,False
+940GZZLUNHT,Northolt Underground Station,E01001316,1726,False
+940GZZLUNHT,Northolt Underground Station,E01001317,2181,False
+940GZZLUNHT,Northolt Underground Station,E01001318,1949,False
+940GZZLUNHT,Northolt Underground Station,E01001319,1549,False
+940GZZLUNHT,Northolt Underground Station,E01001321,2263,False
+940GZZLUNHT,Northolt Underground Station,E01001322,2071,False
+940GZZLUNHT,Northolt Underground Station,E01001323,2015,False
+940GZZLUOXC,Oxford Circus Underground Station,E01000851,1479,False
+940GZZLUOXC,Oxford Circus Underground Station,E01004713,1316,True
+940GZZLUOXC,Oxford Circus Underground Station,E01004714,1668,True
+940GZZLUOXC,Oxford Circus Underground Station,E01004715,1805,False
+940GZZLUOXC,Oxford Circus Underground Station,E01004763,2016,True
+940GZZLUOXC,Oxford Circus Underground Station,E01004765,1869,True
+940GZZLUOXC,Oxford Circus Underground Station,E01035716,2189,True
+940GZZLUPKR,Park Royal Underground Station,E01001247,2269,False
+940GZZLUPKR,Park Royal Underground Station,E01001274,1611,False
+940GZZLUPKR,Park Royal Underground Station,E01001278,2081,False
+940GZZLUPKR,Park Royal Underground Station,E01001280,1816,False
+940GZZLUPKR,Park Royal Underground Station,E01033939,1931,False
+940GZZLUPVL,Perivale Underground Station,E01001343,1439,False
+940GZZLUPVL,Perivale Underground Station,E01001344,2289,False
+940GZZLUPVL,Perivale Underground Station,E01001346,1958,False
+940GZZLUPVL,Perivale Underground Station,E01001347,1972,False
+940GZZLUPVL,Perivale Underground Station,E01001348,1672,False
+940GZZLUPCC,Piccadilly Circus Underground Station,E01000919,1440,True
+940GZZLUPCC,Piccadilly Circus Underground Station,E01004734,1691,True
+940GZZLUPCC,Piccadilly Circus Underground Station,E01004736,1466,True
+940GZZLUPCC,Piccadilly Circus Underground Station,E01004763,2016,True
+940GZZLUPCC,Piccadilly Circus Underground Station,E01035716,2189,True
+940GZZLUQWY,Queensway Underground Station,E01002824,1229,True
+940GZZLUQWY,Queensway Underground Station,E01002826,1256,True
+940GZZLUQWY,Queensway Underground Station,E01002827,1715,True
+940GZZLUQWY,Queensway Underground Station,E01002884,1384,True
+940GZZLUQWY,Queensway Underground Station,E01002885,1317,True
+940GZZLUQWY,Queensway Underground Station,E01004652,1615,False
+940GZZLUQWY,Queensway Underground Station,E01004654,2447,True
+940GZZLUQWY,Queensway Underground Station,E01004693,1211,True
+940GZZLUQWY,Queensway Underground Station,E01004694,1473,False
+940GZZLUQWY,Queensway Underground Station,E01004695,1071,True
+940GZZLUQWY,Queensway Underground Station,E01004696,1445,False
+940GZZLUQWY,Queensway Underground Station,E01004697,1343,False
+940GZZLUQWY,Queensway Underground Station,E01004698,1336,False
+940GZZLUQWY,Queensway Underground Station,E01004699,1754,True
+940GZZLUQWY,Queensway Underground Station,E01004700,1485,False
+940GZZLURYL,Rayners Lane Underground Station,E01002153,1880,False
+940GZZLURYL,Rayners Lane Underground Station,E01002204,1881,False
+940GZZLURYL,Rayners Lane Underground Station,E01002206,1388,False
+940GZZLURYL,Rayners Lane Underground Station,E01002208,1360,False
+940GZZLURYL,Rayners Lane Underground Station,E01002209,1861,False
+940GZZLURYL,Rayners Lane Underground Station,E01002210,1548,False
+940GZZLURYL,Rayners Lane Underground Station,E01002239,1936,False
+940GZZLURYL,Rayners Lane Underground Station,E01002241,1902,False
+940GZZLURBG,Redbridge Underground Station,E01003675,1723,False
+940GZZLURBG,Redbridge Underground Station,E01003676,1941,False
+940GZZLURBG,Redbridge Underground Station,E01003682,1858,False
+940GZZLURBG,Redbridge Underground Station,E01003697,1728,False
+940GZZLURBG,Redbridge Underground Station,E01003795,1235,False
+940GZZLURVY,Roding Valley Underground Station,E01003655,1571,True
+940GZZLURVY,Roding Valley Underground Station,E01003660,1775,False
+940GZZLURVY,Roding Valley Underground Station,E01003745,1412,False
+940GZZLURVY,Roding Valley Underground Station,E01021744,1686,True
+940GZZLURVY,Roding Valley Underground Station,E01021748,1762,False
+940GZZLURSG,Ruislip Gardens Underground Station,E01002465,1714,False
+940GZZLURSG,Ruislip Gardens Underground Station,E01002466,1724,False
+940GZZLURSG,Ruislip Gardens Underground Station,E01002468,1714,False
+940GZZLURSG,Ruislip Gardens Underground Station,E01002495,1880,False
+940GZZLURSM,Ruislip Manor Underground Station,E01002435,1536,False
+940GZZLURSM,Ruislip Manor Underground Station,E01002468,1714,False
+940GZZLURSM,Ruislip Manor Underground Station,E01002469,1656,False
+940GZZLURSM,Ruislip Manor Underground Station,E01002470,1834,False
+940GZZLURSM,Ruislip Manor Underground Station,E01002471,1632,False
+940GZZLURSP,Ruislip Underground Station,E01002435,1536,False
+940GZZLURSP,Ruislip Underground Station,E01002467,1604,False
+940GZZLURSP,Ruislip Underground Station,E01002469,1656,False
+940GZZLURSP,Ruislip Underground Station,E01002470,1834,False
+940GZZLURSP,Ruislip Underground Station,E01002535,2188,False
+940GZZLURSP,Ruislip Underground Station,E01002536,1330,False
+940GZZLURSQ,Russell Square Underground Station,E01000850,1424,True
+940GZZLURSQ,Russell Square Underground Station,E01000853,1405,True
+940GZZLURSQ,Russell Square Underground Station,E01000855,1310,True
+940GZZLURSQ,Russell Square Underground Station,E01000914,1419,False
+940GZZLURSQ,Russell Square Underground Station,E01000915,1530,False
+940GZZLURSQ,Russell Square Underground Station,E01000918,1792,True
+940GZZLURSQ,Russell Square Underground Station,E01000920,1623,False
+940GZZLURSQ,Russell Square Underground Station,E01000937,1119,True
+940GZZLURSQ,Russell Square Underground Station,E01000939,1447,True
+940GZZLURSQ,Russell Square Underground Station,E01000941,1195,True
+940GZZLURSQ,Russell Square Underground Station,E01000942,1013,True
+940GZZLURSQ,Russell Square Underground Station,E01000943,1585,True
+940GZZLURSQ,Russell Square Underground Station,E01000956,1505,True
+940GZZLURSQ,Russell Square Underground Station,E01035711,2433,False
+940GZZLURSQ,Russell Square Underground Station,E01035712,2457,True
+940GZZLUSBC,Shepherd's Bush,E01001851,1465,False
+940GZZLUSBC,Shepherd's Bush,E01001852,1629,False
+940GZZLUSBC,Shepherd's Bush,E01001853,1497,False
+940GZZLUSBC,Shepherd's Bush,E01001854,1760,False
+940GZZLUSBC,Shepherd's Bush,E01001855,1663,False
+940GZZLUSBC,Shepherd's Bush,E01001856,1645,True
+940GZZLUSBC,Shepherd's Bush,E01001857,1547,False
+940GZZLUSBC,Shepherd's Bush,E01001896,1398,False
+940GZZLUSBC,Shepherd's Bush,E01001940,1538,False
+940GZZLUSBC,Shepherd's Bush,E01001941,1566,False
+940GZZLUSBC,Shepherd's Bush,E01001943,2263,True
+940GZZLUSBC,Shepherd's Bush,E01001944,1680,True
+940GZZLUSBC,Shepherd's Bush,E01002866,1833,False
+940GZZLUSBC,Shepherd's Bush,E01002869,1740,False
+940GZZLUSBC,Shepherd's Bush,E01002870,1593,True
+940GZZLUSBC,Shepherd's Bush,E01002872,1349,False
+940GZZLUSBC,Shepherd's Bush,E01002873,1361,False
+940GZZLUSNB,Snaresbrook Underground Station,E01003774,1934,False
+940GZZLUSNB,Snaresbrook Underground Station,E01003776,1735,False
+940GZZLUSNB,Snaresbrook Underground Station,E01003777,1824,False
+940GZZLUSNB,Snaresbrook Underground Station,E01003778,1945,False
+940GZZLUSNB,Snaresbrook Underground Station,E01003779,1649,False
+940GZZLUSEA,South Ealing Underground Station,E01001229,1518,False
+940GZZLUSEA,South Ealing Underground Station,E01001230,1370,False
+940GZZLUSEA,South Ealing Underground Station,E01001233,1444,False
+940GZZLUSEA,South Ealing Underground Station,E01001300,1615,False
+940GZZLUSEA,South Ealing Underground Station,E01001301,1886,False
+940GZZLUSEA,South Ealing Underground Station,E01001303,1725,False
+940GZZLUSEA,South Ealing Underground Station,E01001304,1658,False
+940GZZLUSEA,South Ealing Underground Station,E01001382,1481,False
+940GZZLUSEA,South Ealing Underground Station,E01001385,1678,False
+940GZZLUSEA,South Ealing Underground Station,E01001386,1798,False
+940GZZLUSHH,South Harrow Underground Station,E01002132,2037,False
+940GZZLUSHH,South Harrow Underground Station,E01002133,2042,False
+940GZZLUSHH,South Harrow Underground Station,E01002138,1610,False
+940GZZLUSHH,South Harrow Underground Station,E01002218,1817,False
+940GZZLUSHH,South Harrow Underground Station,E01002219,1930,False
+940GZZLUSHH,South Harrow Underground Station,E01002221,1630,False
+940GZZLUSHH,South Harrow Underground Station,E01034599,1671,False
+940GZZLUSHH,South Harrow Underground Station,E01034600,1971,False
+940GZZLUSRP,South Ruislip,E01002495,1880,False
+940GZZLUSRP,South Ruislip,E01002497,2481,False
+940GZZLUSRP,South Ruislip,E01002498,1414,False
+940GZZLUSWF,South Woodford Underground Station,E01003668,1719,False
+940GZZLUSWF,South Woodford Underground Station,E01003674,2424,False
+940GZZLUSWF,South Woodford Underground Station,E01003759,1586,False
+940GZZLUSWF,South Woodford Underground Station,E01003762,1730,False
+940GZZLUSWF,South Woodford Underground Station,E01003764,2105,False
+940GZZLUSWF,South Woodford Underground Station,E01003765,1939,False
+940GZZLUSWF,South Woodford Underground Station,E01003775,1658,False
+940GZZLUSWF,South Woodford Underground Station,E01003780,1563,False
+940GZZLUSPU,St. Paul's Underground Station,E01000001,1475,True
+940GZZLUSPU,St. Paul's Underground Station,E01000002,1384,True
+940GZZLUSPU,St. Paul's Underground Station,E01000003,1613,False
+940GZZLUSPU,St. Paul's Underground Station,E01032740,1392,False
+940GZZLUSPU,St. Paul's Underground Station,E01033490,1399,False
+940GZZLUSUH,Sudbury Hill Underground Station,E01000606,1872,False
+940GZZLUSUH,Sudbury Hill Underground Station,E01001311,2518,False
+940GZZLUSUH,Sudbury Hill Underground Station,E01001312,1968,False
+940GZZLUSUH,Sudbury Hill Underground Station,E01002135,2015,False
+940GZZLUSUT,Sudbury Town Underground Station,E01000607,2591,False
+940GZZLUSUT,Sudbury Town Underground Station,E01000609,2059,False
+940GZZLUSUT,Sudbury Town Underground Station,E01000611,1928,False
+940GZZLUSUT,Sudbury Town Underground Station,E01000612,1766,False
+940GZZLUSUT,Sudbury Town Underground Station,E01001308,1941,False
+940GZZLUSUT,Sudbury Town Underground Station,E01001313,1725,False
+940GZZLUTHB,Theydon Bois Underground Station,E01021805,1379,False
+940GZZLUTNG,Turnham Green Underground Station,E01001377,1637,False
+940GZZLUTNG,Turnham Green Underground Station,E01001379,1736,False
+940GZZLUTNG,Turnham Green Underground Station,E01001859,2703,False
+940GZZLUTNG,Turnham Green Underground Station,E01001927,1364,False
+940GZZLUTNG,Turnham Green Underground Station,E01002569,2120,False
+940GZZLUTNG,Turnham Green Underground Station,E01002570,1620,False
+940GZZLUTNG,Turnham Green Underground Station,E01002573,1548,False
+940GZZLUTNG,Turnham Green Underground Station,E01002574,1733,False
+940GZZLUTNG,Turnham Green Underground Station,E01002575,1619,False
+940GZZLUTNG,Turnham Green Underground Station,E01002689,1559,False
+940GZZLUTNG,Turnham Green Underground Station,E01002693,1790,False
+940GZZLUTNG,Turnham Green Underground Station,E01032572,1608,False
+940GZZLUWSD,Wanstead Underground Station,E01003777,1824,False
+940GZZLUWSD,Wanstead Underground Station,E01003778,1945,False
+940GZZLUWSD,Wanstead Underground Station,E01003779,1649,False
+940GZZLUWSD,Wanstead Underground Station,E01003789,1424,False
+940GZZLUWSD,Wanstead Underground Station,E01003795,1235,False
+940GZZLUWSD,Wanstead Underground Station,E01003796,1580,False
+940GZZLUWTA,West Acton Underground Station,E01001195,1824,False
+940GZZLUWTA,West Acton Underground Station,E01001197,1854,False
+940GZZLUWTA,West Acton Underground Station,E01001273,1675,False
+940GZZLUWTA,West Acton Underground Station,E01001274,1611,False
+940GZZLUWTA,West Acton Underground Station,E01001350,1439,False
+940GZZLUWRP,West Ruislip,E01002534,1523,False
+940GZZLUWRP,West Ruislip,E01002536,1330,False
+940GZZLUWRP,West Ruislip,E01002537,2483,False

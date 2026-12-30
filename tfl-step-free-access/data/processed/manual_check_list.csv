@@ -1,0 +1,76 @@
+naptan_id,name,lat,lon,lines,api_access_via_lift,api_is_hub_substitution,zenodo_matched,zenodo_step_free,zenodo_match_distance_m,resolved_tier,resolution,severity,needs_manual_check
+940GZZLUALP,Alperton Underground Station,51.540627,-0.29961,piccadilly,,False,True,True,22.0,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUASG,Arnos Grove Underground Station,51.616446,-0.133062,piccadilly,,False,True,True,28.6,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUASL,Arsenal Underground Station,51.558655,-0.107457,piccadilly,,False,True,False,126.6,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUBNK,Bank,51.513395,-0.089095,central,,True,True,True,11.9,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUBLG,Bethnal Green Underground Station,51.527222,-0.055506,central,,False,True,True,11.8,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUBND,Bond Street,51.513362,-0.148795,central,,True,True,True,108.9,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUBOS,Boston Manor Underground Station,51.495635,-0.324939,piccadilly,,False,True,False,28.8,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUBDS,Bounds Green Underground Station,51.607034,-0.124235,piccadilly,,False,True,False,13.3,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUBKH,Buckhurst Hill Underground Station,51.626605,0.046757,central,,False,True,True,3.8,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUCHL,Chancery Lane Underground Station,51.518247,-0.111583,central,,False,True,False,7.8,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUCWL,Chigwell Underground Station,51.617916,0.075041,central,,False,True,False,40.2,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUCKS,Cockfosters Underground Station,51.65152,-0.149171,piccadilly,,False,True,True,42.2,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUCGN,Covent Garden Underground Station,51.513093,-0.124436,piccadilly,,False,True,False,17.7,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUEBY,Ealing Broadway,51.514993,-0.302131,central,,True,True,True,45.2,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUEAN,East Acton Underground Station,51.516612,-0.247248,central,,False,True,False,15.0,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUEAE,Eastcote Underground Station,51.576506,-0.397373,piccadilly,,False,True,False,16.7,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUFLP,Fairlop Underground Station,51.595618,0.091004,central,,False,True,False,14.9,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUFPK,Finsbury Park,51.564778,-0.105876,piccadilly,,True,True,False,10.7,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUGTH,Gants Hill Underground Station,51.576544,0.066185,central,,False,True,True,46.7,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUGTR,Gloucester Road Underground Station,51.494316,-0.182658,piccadilly,,False,True,False,11.0,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUGGH,Grange Hill Underground Station,51.613378,0.092066,central,,False,True,False,4.5,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUGFD,Greenford,51.542657,-0.345789,central,,True,True,False,53.3,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHSD,Hammersmith,51.492304,-0.223619,piccadilly,,True,True,True,85.1,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHGR,Hanger Lane Underground Station,51.530177,-0.292704,central,,False,True,False,23.6,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHNX,Hatton Cross Underground Station,51.466747,-0.423191,piccadilly,,False,True,False,1.6,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHR4,Heathrow Airport Terminal 4,51.458837,-0.446419,piccadilly,,True,True,True,72.5,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHR5,Heathrow Airport Terminal 5,51.471569,-0.489556,piccadilly,,True,True,True,107.3,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHRC,Heathrow Terminals 2 & 3,51.471618,-0.454037,piccadilly,,True,True,True,131.4,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHBN,Holborn Underground Station,51.51758,-0.120475,central+piccadilly,,False,True,False,37.2,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHPK,Holland Park Underground Station,51.507143,-0.205679,central,,False,True,False,24.6,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHWY,Holloway Road Underground Station,51.552697,-0.113244,piccadilly,,False,True,False,31.2,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHWC,Hounslow Central Underground Station,51.471295,-0.366578,piccadilly,,False,True,False,28.3,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUHPC,Hyde Park Corner Underground Station,51.503035,-0.152441,piccadilly,,False,True,False,19.1,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUICK,Ickenham Underground Station,51.561992,-0.442001,piccadilly,,False,True,False,8.6,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUKSX,King's Cross & St Pancras International,51.531683,-0.123538,piccadilly,,True,True,True,89.4,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUKNB,Knightsbridge Underground Station,51.501669,-0.160508,piccadilly,,False,True,True,28.1,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLULGT,Lancaster Gate Underground Station,51.511723,-0.175494,central,,False,True,False,13.8,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLULSQ,Leicester Square Underground Station,51.511386,-0.128426,piccadilly,,False,True,False,20.8,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLULYN,Leyton Underground Station,51.556589,-0.005523,central,,False,True,False,8.9,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLULYS,Leytonstone Underground Station,51.568324,0.008194,central,,False,True,True,2.2,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLULVT,Liverpool Street,51.51794,-0.083162,central,,True,True,False,148.0,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLULGN,Loughton Underground Station,51.641443,0.055476,central,,False,True,False,21.1,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUMRH,Manor House Underground Station,51.570738,-0.096118,piccadilly,,False,True,False,17.1,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUMBA,Marble Arch Underground Station,51.513424,-0.158953,central,,False,True,False,43.7,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUNBP,Newbury Park Underground Station,51.575726,0.090004,central,,False,True,False,20.2,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUNAN,North Acton Underground Station,51.523524,-0.259755,central,,False,True,True,6.8,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUNEN,North Ealing Underground Station,51.517505,-0.288868,piccadilly,,False,True,False,14.2,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUNFD,Northfields Underground Station,51.499319,-0.314719,piccadilly,,False,True,False,34.0,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUNHT,Northolt Underground Station,51.548236,-0.368699,central,,False,True,False,24.0,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUNHG,Notting Hill Gate Underground Station,51.509128,-0.196104,central,,False,True,True,16.9,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUOSY,Osterley Underground Station,51.481274,-0.352224,piccadilly,,False,True,True,32.5,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUPKR,Park Royal Underground Station,51.527123,-0.284341,piccadilly,,False,True,False,15.9,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUPVL,Perivale Underground Station,51.536717,-0.323446,central,,False,True,False,26.0,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUPCC,Piccadilly Circus Underground Station,51.51005,-0.133798,piccadilly,,False,True,False,26.7,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUQWY,Queensway Underground Station,51.510312,-0.187152,central,,False,True,False,17.4,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLURBG,Redbridge Underground Station,51.576243,0.04536,central,,False,True,False,12.1,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLURSG,Ruislip Gardens Underground Station,51.560736,-0.41071,central,,False,True,False,26.6,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLURSM,Ruislip Manor Underground Station,51.573202,-0.412973,piccadilly,,False,True,False,25.5,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLURSQ,Russell Square Underground Station,51.523073,-0.124285,piccadilly,,False,True,False,10.3,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSBC,Shepherd's Bush,51.504791,-0.219213,central,,True,True,False,48.2,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSNB,Snaresbrook Underground Station,51.580678,0.02144,central,,False,True,False,37.5,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSEA,South Ealing Underground Station,51.501003,-0.307424,piccadilly,,False,True,False,50.1,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSHH,South Harrow Underground Station,51.564888,-0.352492,piccadilly,,False,True,False,9.6,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSRP,South Ruislip,51.556893,-0.399076,central,,True,True,False,49.5,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSGT,Southgate Underground Station,51.632315,-0.127816,piccadilly,,False,True,True,1.8,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSPU,St. Paul's Underground Station,51.514936,-0.097567,central,,False,True,False,1.1,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSTD,Stratford,51.541508,-0.00241,central,,True,True,True,75.5,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUSUH,Sudbury Hill Underground Station,51.556946,-0.336435,piccadilly,,False,True,False,27.7,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUTCR,Tottenham Court Road,51.516018,-0.130888,central,,True,True,True,65.9,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUTPN,Turnpike Lane Underground Station,51.590272,-0.102953,piccadilly,,False,True,True,16.5,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUWSD,Wanstead Underground Station,51.575501,0.028527,central,,False,True,False,23.0,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUWTA,West Acton Underground Station,51.518001,-0.28098,central,,False,True,False,11.3,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUWRP,West Ruislip,51.569721,-0.437816,central,,True,True,False,2.5,Not step-free,zenodo_only_api_unavailable,low,True
+940GZZLUWCY,White City Underground Station,51.511959,-0.224297,central,,False,True,True,16.3,Step-free,zenodo_only_api_unavailable,low,True
+940GZZLUWOG,Wood Green Underground Station,51.597479,-0.109886,piccadilly,,False,True,True,9.1,Step-free,zenodo_only_api_unavailable,low,True

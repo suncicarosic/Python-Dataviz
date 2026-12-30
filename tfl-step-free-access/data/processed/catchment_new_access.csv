@@ -1,0 +1,66 @@
+naptan_id,name,lines,lat,lon,n_lsoas_in_catchment,residents_in_catchment,residents_already_covered,residents_new_access
+940GZZLUHWY,Holloway Road Underground Station,piccadilly,51.552697,-0.113244,19,32484,0,32484
+940GZZLUMED,Mile End Underground Station,central,51.525122,-0.03364,15,31062,0,31062
+940GZZLUCAR,Caledonian Road Underground Station,piccadilly,51.548519,-0.118493,16,28682,0,28682
+940GZZLUASL,Arsenal Underground Station,piccadilly,51.558655,-0.107457,17,27685,0,27685
+940GZZLUFPK,Finsbury Park,piccadilly,51.564778,-0.105876,16,27443,0,27443
+940GZZLULYN,Leyton Underground Station,central,51.556589,-0.005523,12,22959,0,22959
+940GZZLUTNG,Turnham Green Underground Station,piccadilly,51.495148,-0.254555,12,21037,0,21037
+940GZZLUSBC,Shepherd's Bush,central,51.504791,-0.219213,17,27527,7181,20346
+940GZZLUMRH,Manor House Underground Station,piccadilly,51.570738,-0.096118,11,18537,0,18537
+940GZZLUNBP,Newbury Park Underground Station,central,51.575726,0.090004,8,17258,0,17258
+940GZZLUNFD,Northfields Underground Station,piccadilly,51.499319,-0.314719,10,16343,0,16343
+940GZZLUSEA,South Ealing Underground Station,piccadilly,51.501003,-0.307424,10,16173,0,16173
+940GZZLUBDS,Bounds Green Underground Station,piccadilly,51.607034,-0.124235,10,19648,3772,15876
+940GZZLUSWF,South Woodford Underground Station,central,51.591907,0.027338,8,14724,0,14724
+940GZZLUSHH,South Harrow Underground Station,piccadilly,51.564888,-0.352492,8,14708,0,14708
+940GZZLUBSC,Barons Court Underground Station,piccadilly,51.490311,-0.213427,18,27755,13408,14347
+940GZZLULGT,Lancaster Gate Underground Station,central,51.511723,-0.175494,10,14091,0,14091
+940GZZLURYL,Rayners Lane Underground Station,piccadilly,51.575147,-0.371127,8,13756,0,13756
+940GZZLUNHT,Northolt Underground Station,central,51.548236,-0.368699,7,13754,0,13754
+940GZZLUCHL,Chancery Lane Underground Station,central,51.518247,-0.111583,9,15212,1792,13420
+940GZZLUSUT,Sudbury Town Underground Station,piccadilly,51.550815,-0.315745,6,12010,0,12010
+940GZZLUHPK,Holland Park Underground Station,central,51.507143,-0.205679,13,18724,6883,11841
+940GZZLUHWC,Hounslow Central Underground Station,piccadilly,51.471295,-0.366578,9,19638,9017,10621
+940GZZLUEAN,East Acton Underground Station,central,51.516612,-0.247248,6,12057,1825,10232
+940GZZLURSP,Ruislip Underground Station,piccadilly,51.571354,-0.421898,6,10148,0,10148
+940GZZLUPKR,Park Royal Underground Station,piccadilly,51.527123,-0.284341,5,9708,0,9708
+940GZZLUEAE,Eastcote Underground Station,piccadilly,51.576506,-0.397373,6,9705,0,9705
+940GZZLULVT,Liverpool Street,central,51.51794,-0.083162,7,12685,3003,9682
+940GZZLUWSD,Wanstead Underground Station,central,51.575501,0.028527,6,9657,0,9657
+940GZZLUHGR,Hanger Lane Underground Station,central,51.530177,-0.292704,6,11082,1721,9361
+940GZZLUPVL,Perivale Underground Station,central,51.536717,-0.323446,5,9330,0,9330
+940GZZLUSNB,Snaresbrook Underground Station,central,51.580678,0.02144,5,9087,0,9087
+940GZZLUQWY,Queensway Underground Station,central,51.510312,-0.187152,15,22081,13384,8697
+940GZZLURBG,Redbridge Underground Station,central,51.576243,0.04536,5,8485,0,8485
+940GZZLUWTA,West Acton Underground Station,central,51.518001,-0.28098,5,8403,0,8403
+940GZZLUSUH,Sudbury Hill Underground Station,piccadilly,51.556946,-0.336435,4,8373,0,8373
+940GZZLURSM,Ruislip Manor Underground Station,piccadilly,51.573202,-0.412973,5,8372,0,8372
+940GZZLUHBN,Holborn Underground Station,central+piccadilly,51.51758,-0.120475,9,14218,5966,8252
+940GZZLURSG,Ruislip Gardens Underground Station,central,51.560736,-0.41071,4,7032,0,7032
+940GZZLURSQ,Russell Square Underground Station,piccadilly,51.523073,-0.124285,15,23257,16252,7005
+940GZZLUFLP,Fairlop Underground Station,central,51.595618,0.091004,4,9030,2032,6998
+940GZZLUMBA,Marble Arch Underground Station,central,51.513424,-0.158953,8,11354,4431,6923
+940GZZLUBOS,Boston Manor Underground Station,piccadilly,51.495635,-0.324939,4,6904,0,6904
+940GZZLUBKE,Barkingside Underground Station,central,51.585689,0.088585,3,6216,0,6216
+940GZZLUECM,Ealing Common Underground Station,piccadilly,51.51014,-0.288265,8,13390,7460,5930
+940GZZLUSRP,South Ruislip,central,51.556893,-0.399076,3,5775,0,5775
+940GZZLUGGH,Grange Hill Underground Station,central,51.613378,0.092066,5,9157,3653,5504
+940GZZLUGFD,Greenford,central,51.542657,-0.345789,3,5473,0,5473
+940GZZLUWRP,West Ruislip,central,51.569721,-0.437816,3,5336,0,5336
+940GZZLUDBN,Debden Underground Station,central,51.645386,0.083782,3,5061,0,5061
+940GZZLURVY,Roding Valley Underground Station,central,51.617199,0.043647,5,8206,3257,4949
+940GZZLUNEN,North Ealing Underground Station,piccadilly,51.517505,-0.288868,5,8300,3575,4725
+940GZZLUGTR,Gloucester Road Underground Station,piccadilly,51.494316,-0.182658,16,22733,18093,4640
+940GZZLUSPU,St. Paul's Underground Station,central,51.514936,-0.097567,5,7263,2859,4404
+940GZZLUICK,Ickenham Underground Station,piccadilly,51.561992,-0.442001,4,7011,3106,3905
+940GZZLUCWL,Chigwell Underground Station,central,51.617916,0.075041,2,3389,0,3389
+940GZZLUOXC,Oxford Circus Underground Station,central,51.515224,-0.141903,7,12342,9058,3284
+940GZZLUEPG,Epping Underground Station,central,51.69368,0.113767,2,3244,0,3244
+940GZZLULGN,Loughton Underground Station,central,51.641443,0.055476,2,2991,0,2991
+940GZZLUHNX,Hatton Cross Underground Station,piccadilly,51.466747,-0.423191,1,2068,0,2068
+940GZZLUCGN,Covent Garden Underground Station,piccadilly,51.513093,-0.124436,6,10276,8249,2027
+940GZZLULSQ,Leicester Square Underground Station,piccadilly,51.511386,-0.128426,6,10276,8249,2027
+940GZZLUHPC,Hyde Park Corner Underground Station,piccadilly,51.503035,-0.152441,6,8357,6355,2002
+940GZZLUTHB,Theydon Bois Underground Station,central,51.671759,0.103085,1,1379,0,1379
+940GZZLUPCC,Piccadilly Circus Underground Station,piccadilly,51.51005,-0.133798,5,8802,8802,0
