@@ -2,7 +2,7 @@
 
 ## Submission type
 
-- [ ] Individual
+- [X] Individual
 - [ ] Team of two
 - [ ] Team of three
 
@@ -14,7 +14,7 @@ or vague labels such as “helped with charts” without explaining the contribu
 
 | Contributor | Specific contributions |
 | --- | --- |
-|  |  |
+|Suncica Rosic  |Full Project Planning, Exeuction and Verification  |
 |  |  |
 |  |  |
 
@@ -25,4 +25,4 @@ the central calculations and design decisions, and takes responsibility for the 
 
 **Confirmation by all contributors:** `TBD`
 
-For an individual submission, write: “This is an individual submission.”
+This is an individual submission.

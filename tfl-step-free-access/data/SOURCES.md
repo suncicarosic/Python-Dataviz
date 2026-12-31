@@ -83,6 +83,24 @@ Access date for everything: 2026-12-25.
 - **Source**: TfL digital colour standard — https://blog.tfl.gov.uk/2022/12/22/digital-colour-standard/
   (reaffirmed in a 2024 follow-up post). Central `#DC241F`, Piccadilly `#0019A8`.
 
+## Colour/contrast validation (every palette used across Figures 1-5)
+
+Run with the dataviz skill's `validate_palette.js` (`--mode light`; every figure here has a white
+background), not eyeballed. Full verdicts, not just pass/fail:
+
+| Palette | Hex | Verdict |
+| --- | --- | --- |
+| `LINE_COLOUR` (Central/Piccadilly), Figures 1,2,4,5 | `#DC241F`, `#0019A8` | **FAIL**, lightness band only (Piccadilly blue, L 0.35, reads darker than the tool's general-purpose categorical band). CVD separation and normal-vision discrimination both pass comfortably (ΔE 26.8-44.5). **Not changed**: this is TfL's own official digital colour standard (§4 above), not a freely-choosable categorical hue — a validator tuned for arbitrary palettes, not branded transit colours, correctly flags it as unusually dark but the two lines remain clearly distinguishable by eye and to every colour-vision type tested. |
+| `TIER_COLOUR` (step-free / not step-free), Figures 1,5 | `#e8a855`, `#8a4a00` | **PASS** on every hard check (CVD ΔE 30.0-30.1). One WARN: `#e8a855`'s contrast against white is 2.07:1 (below the 3:1 relief threshold) — already mitigated, both figures label this colour with visible legend text, never colour alone. |
+| Figure 2's grey "already step-free" marker vs. both line colours | `#b0b0b0`, `#DC241F`, `#0019A8` | Blue repeats the lightness-band note above; grey correctly reads as below the chroma floor — the tool's own message notes a context/muted grey isn't meant to pass a *categorical identity* check in the first place. CVD separation passes comfortably (ΔE 20.2-28.9); the marker also uses a different shape (square, not circle) as a second, non-colour cue. |
+| Figure 5's green "recommended" marker vs. `TIER_COLOUR` | `#1B7F3A`, `#e8a855`, `#8a4a00` | **PASS** on every hard check (ΔE 18.8-30.0); same contrast WARN on `#e8a855`, same existing mitigation (legend text). |
+| Figure 3's 8-station categorical palette | `#257de0`, `#f47230`, `#00b894`, `#f2a600`, `#ee7fac`, `#008a17`, `#6a4ce2`, `#ec4647` | **PASS** on every hard check — the highest-risk palette (8 hues) passes CVD separation (worst adjacent pair `#f2a600`↔`#00b894`, ΔE 11.8 protan). WARN: 4 of 8 colours are below 3:1 contrast against white — already mitigated, every line in Figure 3 carries a direct, colour-matched name label at its end, not a legend swatch alone. |
+
+No FAIL required a colour change: the one real FAIL (Piccadilly blue's lightness) is an institutional
+branding constraint, not an accessibility problem — confirmed by its own comfortable CVD-separation
+numbers — and every WARN already has the "visible labels" relief the tool asks for, by design
+(every figure in this report names things directly rather than relying on a legend swatch alone).
+
 ## 5. Manual verification of the 9 disagreement stations (2026-12-27)
 
 - **Source**: TfL's official, current **Step-free Tube Guide**, downloaded

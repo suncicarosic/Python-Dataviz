@@ -46,6 +46,22 @@ branch_order = pd.DataFrame(branch_rows)
 print(f"branch_order: {len(branch_order)} rows, "
       f"{branch_order['naptan_id'].nunique()} unique stations referenced")
 
+# Verify: no duplicate (line, branch, position) triple, and within each
+# branch the sequence is contiguous 1..n with no gap or repeat -- every map
+# figure's line-drawing code assumes this ordering is clean, not just plausible.
+assert not branch_order.duplicated(["line", "branch_name", "seq_no"]).any(), (
+    "Stopping: duplicate (line, branch_name, seq_no) rows in branch_order."
+)
+for (line, branch_name), grp in branch_order.groupby(["line", "branch_name"]):
+    expected = list(range(1, len(grp) + 1))
+    actual = sorted(grp["seq_no"].tolist())
+    assert actual == expected, (
+        f"Stopping: {line}/{branch_name} has a gap or repeat in seq_no "
+        f"(expected 1..{len(grp)}, got {actual})."
+    )
+print("CHECK OK: branch_order has no duplicate (line, branch_name, seq_no) rows, "
+      "and every branch's seq_no is contiguous.")
+
 # %%
 # --- 2. TfL StopPoint accessibility flag, name and coordinates -------------
 # Also the source of name/lat/lon for every station (not the Route/Sequence
@@ -312,6 +328,22 @@ manual_check_list = step_free_status[step_free_status["needs_manual_check"]].sor
     "severity", key=lambda s: s.map({"high": 0, "medium": 1, "low": 2})
 )
 manual_check_list.to_csv(PROC_DIR / "manual_check_list.csv", index=False)
+
+# Verify, before trusting these files downstream: the row count matches the
+# known total (101 unique Central+Piccadilly stations, Holborn counted once),
+# naptan_id is a clean primary key, and every station actually got classified
+# -- a silently-unresolved station would otherwise just vanish from Figure 2
+# onward (its resolved_tier would read as NaN, not "Not step-free").
+assert len(step_free_status) == 101, (
+    f"Stopping: expected 101 unique stations, got {len(step_free_status)}."
+)
+assert step_free_status["naptan_id"].is_unique, "Stopping: duplicate naptan_id in step_free_status."
+assert step_free_status["resolved_tier"].notna().all(), (
+    "Stopping: a station has no resolved_tier -- every station must be classified "
+    "Step-free or Not step-free."
+)
+print(f"CHECK OK: {len(step_free_status)} unique stations, naptan_id is a clean key, "
+      f"every station has a resolved_tier.")
 
 print(f"\nWrote {PROC_DIR / 'branch_order.csv'}")
 print(f"Wrote {PROC_DIR / 'step_free_status.csv'}")

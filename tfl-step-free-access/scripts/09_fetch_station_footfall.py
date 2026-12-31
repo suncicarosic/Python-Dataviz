@@ -154,6 +154,24 @@ if n_missing:
     print(station_footfall[station_footfall["footfall"].isna()])
     raise RuntimeError(f"{n_missing} missing footfall rows -- stopping rather than leaving gaps.")
 
+# Row count, primary key, and date-range checks -- Figure 3 plots exactly
+# 101 candidates-and-context stations x 8 years (2019-2026); a wrong row
+# count or a mislabelled year wouldn't necessarily show up as a NaN above.
+n_stations = stations["naptan_id"].nunique()
+expected_rows = n_stations * 8
+assert len(station_footfall) == expected_rows, (
+    f"Stopping: expected {n_stations} stations x 8 years = {expected_rows} rows, "
+    f"got {len(station_footfall)}."
+)
+assert not station_footfall.duplicated(["naptan_id", "year"]).any(), (
+    "Stopping: duplicate (naptan_id, year) rows in station_footfall."
+)
+assert sorted(station_footfall["year"].unique().tolist()) == list(range(2019, 2027)), (
+    f"Stopping: expected years 2019-2026, got {sorted(station_footfall['year'].unique().tolist())}."
+)
+print(f"CHECK OK: {len(station_footfall)} rows ({n_stations} stations x 8 years), "
+      f"no duplicate (naptan_id, year) keys, years run 2019-2026 with no gap.")
+
 # %%
 # --- Cross-check: our computed 2024 total (in millions) vs. the Zenodo ----
 # --- dataset's independent single-year estimate, for a handful of --------
@@ -172,7 +190,18 @@ check["ratio"] = check["our_millions"] / check["annual_usage_millions_2024"]
 print(check[["name", "our_millions", "annual_usage_millions_2024", "ratio"]].sample(
     min(8, len(check)), random_state=0
 ))
-print(f"\nMedian ratio (our computed total / Zenodo estimate): {check['ratio'].median():.2f}")
+median_ratio = check["ratio"].median()
+print(f"\nMedian ratio (our computed total / Zenodo estimate): {median_ratio:.2f}")
+# This cross-check was previously done once by hand and only written up in
+# SOURCES.md; asserting it here means it reruns, and re-verifies the
+# aggregation, every time the footfall data is refetched, not just the one
+# time it was checked.
+assert 0.9 <= median_ratio <= 1.1, (
+    f"Stopping: median ratio {median_ratio:.2f} is too far from 1.0 -- the "
+    f"footfall aggregation and the Zenodo estimate should roughly agree."
+)
+print(f"CHECK OK: median ratio {median_ratio:.2f} is within [0.90, 1.10] of the "
+      f"independent Zenodo estimate.")
 
 # %%
 out_path = PROC_DIR / "station_footfall_by_year.csv"

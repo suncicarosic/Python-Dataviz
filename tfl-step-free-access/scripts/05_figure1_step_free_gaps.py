@@ -220,7 +220,7 @@ fig.text(0.5, 0.94, "Step-free access gaps on the Central and Piccadilly lines, 
 # its own fig.text() call. To centre the whole line, widths are measured
 # with a throwaway text object first, then the real pieces are placed
 # starting from the computed centred offset.
-subtitle_y = 0.90
+subtitle_y = 0.9067  # title_y - 0.3in / FIG_H, matching Figure 3's title-to-subtitle gap
 subtitle_fontsize = 11
 separator = "   ·   "
 clauses = []

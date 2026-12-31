@@ -86,6 +86,16 @@ for _, st in top8.iterrows():
 
 # %%
 out = pd.DataFrame(rows)
+
+# Row count and geometry-validity checks -- one isochrone per shortlisted
+# candidate, and a failed OSM/Overpass fetch should stop the pipeline here,
+# not silently hand Figure 4 a degenerate (zero-area) polygon to draw.
+assert len(out) == 8, f"Stopping: expected 8 isochrones (top 8 candidates), got {len(out)}."
+assert (out["n_reachable_nodes"] > 0).all(), "Stopping: a candidate has zero reachable street nodes."
+assert out["isochrone_wkt_bng"].notna().all(), "Stopping: a candidate has no isochrone geometry."
+assert (out["isochrone_area_m2"] > 0).all(), "Stopping: a candidate's isochrone has zero area."
+print(f"CHECK OK: {len(out)} isochrones, all with reachable nodes and valid, positive-area geometry.")
+
 out_path = PROC_DIR / "station_isochrones_network.csv"
 out.to_csv(out_path, index=False)
 print(f"Wrote {out_path}")
