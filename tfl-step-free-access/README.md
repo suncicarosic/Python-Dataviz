@@ -45,6 +45,14 @@ tfl-step-free-access/
 
 ## Reproduce the analysis
 
+Clone the course repository and check out this project's branch:
+
+```bash
+git clone https://github.com/suncicarosic/Python-Dataviz.git
+cd Python-Dataviz
+git checkout add-tfl-step-free-access-project
+```
+
 From the course-repository root (`Python-Dataviz/`), synchronise the locked environment:
 
 ```bash
@@ -72,8 +80,11 @@ uv run python tfl-step-free-access/scripts/07_fetch_lsoa_population.py
 service refuses every programmatic request, so download *"Lower layer Super Output Areas
 (December 2021) Boundaries EW (BFE) (V10) and Rural Urban Classification"* from
 <https://www.data.gov.uk/dataset/ba4a64d2-e25e-4a05-aa04-db94cb3912b5/lower-layer-super-output-areas-december-2021-boundaries-ew-bfe-v10-and-rural-urban-classificati2>
-(public, no login) and place the extracted `.dbf`/`.prj` files at
-`tfl-step-free-access/data/raw/ons_lsoa_boundaries_2021_ew/`. Then continue:
+(public, no login), extract the archive, and place its files at
+`tfl-step-free-access/data/raw/ons_lsoa_boundaries_2021_ew/`. Script 08 reads only one file from
+that folder, by this exact name: `LSOA_2021_EW_BFE_V10_RUC.dbf` (it parses the attribute table
+directly; the ~500MB `.shp` polygon file in the same archive is not needed and can be left out or
+deleted). Then continue:
 
 ```bash
 uv run python tfl-step-free-access/scripts/08_fetch_lsoa_boundaries.py
@@ -124,6 +135,14 @@ The most important limitations carried into the figures:
   product was not programmatically reachable; the geometric centroid is a minor approximation at
   LSOA scale, not the most accurate option in principle).
 - **2026 footfall is year-to-date** (through 19 December), not a complete year.
+- **Re-running `scripts/09_fetch_station_footfall.py` on a later date is not guaranteed to
+  reproduce the exact footfall numbers quoted in this README and `story.md`** — a re-download was
+  observed to return different values than the ones this project's figures and text are built on.
+  At minimum, 2026's year-to-date cutoff keeps moving forward as the year continues; whether TfL
+  also revises already-published figures on this source was not separately confirmed. The committed
+  tables in `data/processed/` and every number in the text reflect the data as originally fetched;
+  they are not regenerated to match a later re-fetch, and a later re-fetch should not be used to
+  "correct" them.
 
 ## Verification summary
 

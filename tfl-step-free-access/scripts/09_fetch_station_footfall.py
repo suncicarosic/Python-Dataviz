@@ -176,7 +176,16 @@ print(f"CHECK OK: {len(station_footfall)} rows ({n_stations} stations x 8 years)
 # --- Cross-check: our computed 2024 total (in millions) vs. the Zenodo ----
 # --- dataset's independent single-year estimate, for a handful of --------
 # --- stations -- a sense-check on the aggregation, not proof of either ----
-zenodo = pd.read_csv(RAW_DIR / "zenodo_london_underground_metadata_2026-12-27.csv")
+# A fixed date here would break on any day other than when this script was
+# first written -- scripts/03 names the file by the day it was fetched, not
+# a fixed date, so this must glob for whichever copy is actually on disk,
+# same as scripts/05 does for the borough boundaries.
+zenodo_files = sorted(RAW_DIR.glob("zenodo_london_underground_metadata_*.csv"))
+assert zenodo_files, (
+    "Stopping: no zenodo_london_underground_metadata_*.csv in data/raw -- "
+    "run scripts/03_fetch_zenodo_dataset.py first."
+)
+zenodo = pd.read_csv(zenodo_files[-1])
 zenodo_2024 = zenodo.dropna(subset=["annual_usage_millions_2024"]).drop_duplicates("station_name")
 
 check = station_footfall[station_footfall["year"] == 2024].merge(

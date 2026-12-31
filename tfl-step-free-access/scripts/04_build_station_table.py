@@ -7,7 +7,6 @@
 import json
 import math
 import re
-from datetime import date
 from pathlib import Path
 
 import pandas as pd
@@ -15,7 +14,6 @@ import pandas as pd
 RAW_DIR = Path(__file__).resolve().parent.parent / "data" / "raw"
 PROC_DIR = Path(__file__).resolve().parent.parent / "data" / "processed"
 PROC_DIR.mkdir(parents=True, exist_ok=True)
-TODAY = date.today().isoformat()
 
 # %%
 # --- 1. Branch order, from TfL Route/Sequence ------------------------------
@@ -26,8 +24,17 @@ branch_rows = []
 line_station_ids = {}  # line -> set of naptan_id
 
 for line in ["central", "piccadilly"]:
-    path = RAW_DIR / f"tfl_route_sequence_{line}_outbound_{TODAY}.json"
-    payload = json.loads(path.read_text(encoding="utf-8"))
+    # Load the newest matching file rather than one stamped with today's
+    # date: script 01 names its output by the day IT ran, not today, so a
+    # fixed-date path here would break as soon as 01 and 04 run on different
+    # days (see the same fix in scripts/02 and scripts/09).
+    matches = sorted(RAW_DIR.glob(f"tfl_route_sequence_{line}_outbound_*.json"))
+    if not matches:
+        raise FileNotFoundError(
+            f"No tfl_route_sequence_{line}_outbound_*.json in data/raw -- "
+            f"run scripts/01_fetch_tfl_route_sequence.py first."
+        )
+    payload = json.loads(matches[-1].read_text(encoding="utf-8"))
     ids_this_line = set()
     for branch in payload.get("orderedLineRoutes", []):
         for seq_no, naptan_id in enumerate(branch["naptanIds"], start=1):
@@ -71,8 +78,16 @@ print("CHECK OK: branch_order has no duplicate (line, branch_name, seq_no) rows,
 # original naptan id silently fails for exactly those stations. The
 # per-station StopPoint fetch in script 02 was deliberately keyed by the
 # naptan id we requested, so it has no such gap.
-accessibility_path = RAW_DIR / f"tfl_stoppoint_accessibility_{TODAY}.json"
-by_requested_id = json.loads(accessibility_path.read_text(encoding="utf-8"))
+# Load the newest matching file, not one stamped with today's date -- the
+# same same-day coupling as above, since script 02 also names its output by
+# the day it ran.
+accessibility_matches = sorted(RAW_DIR.glob("tfl_stoppoint_accessibility_*.json"))
+if not accessibility_matches:
+    raise FileNotFoundError(
+        "No tfl_stoppoint_accessibility_*.json in data/raw -- "
+        "run scripts/02_fetch_tfl_stoppoint_accessibility.py first."
+    )
+by_requested_id = json.loads(accessibility_matches[-1].read_text(encoding="utf-8"))
 
 station_rows = []
 api_rows = []
@@ -113,8 +128,16 @@ print(f"TfL StopPoint accessibility: {len(api_df)} stations fetched, "
 
 # %%
 # --- 3. Zenodo step-free compilation ---------------------------------------
-zenodo_path = RAW_DIR / f"zenodo_london_underground_metadata_{TODAY}.csv"
-zenodo = pd.read_csv(zenodo_path)
+# Load the newest matching file, not one stamped with today's date -- the
+# same same-day coupling fixed above, since script 03 also names its output
+# by the day it ran.
+zenodo_matches = sorted(RAW_DIR.glob("zenodo_london_underground_metadata_*.csv"))
+if not zenodo_matches:
+    raise FileNotFoundError(
+        "No zenodo_london_underground_metadata_*.csv in data/raw -- "
+        "run scripts/03_fetch_zenodo_dataset.py first."
+    )
+zenodo = pd.read_csv(zenodo_matches[-1])
 print(f"\nZenodo dataset: {len(zenodo)} rows "
       f"(may include >1 row per station name, per its own README)")
 n_blank_step_free = zenodo["step_free_dec2025"].isna().sum()
